@@ -1,11 +1,11 @@
 a=5
 b=10.25
 c="xyz"
-print(type(a))
-print(type(b))
-print(type(c))
+print("type of a:",type(a))
+print("type of b:",type(b))
+print("type of c:",type(c))
 
 Output:
-<class 'int'>
-<class 'float'>
-<class 'str'>
+type of a: <class 'int'>
+type of b: <class 'float'>
+type of c: <class 'str'>
